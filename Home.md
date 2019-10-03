@@ -9,7 +9,7 @@ Shiny server is run as a Docker Image. To install more packages, you simply rebu
 
 1. Log into the Staging server using SSH 
 2. Go to folder /home/ubuntu/shiny-server.docker
-3. Edit the `r-packages.list` file and add your package there
+3. Edit the `r-packages-extra.list` file and add your package there
 4. Rebuild the Docker image: `bash build.sh`. Make sure the image builds successfully. (If it fails, the image does not register, and no changes have been made. Try again with a different package, or google the error message.)
 5. Restart the Shiny server with the new Image: 
 ```bash
