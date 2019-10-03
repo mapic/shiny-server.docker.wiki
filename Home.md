@@ -5,7 +5,7 @@ Welcome to the shiny-server.docker wiki!
 Shiny server is run as a Docker Image. To install more packages, you simply rebuild the Docker Image with the new packages, and restart the Shiny server.
 
 
-### Step-by-step Instructions
+### Step-by-step Instructions (for Staging server)
 
 1. Log into the Staging server using SSH 
 2. Go to folder /home/ubuntu/shiny-server.docker
