@@ -4,6 +4,8 @@ Welcome to the shiny-server.docker wiki!
 
 Shiny server is run as a Docker Image. To install more packages, you simply rebuild the Docker Image with the new packages, and restart the Shiny server.
 
+### See versions of installed packages
+See this page for instructions: https://github.com/mapic/shiny-server.docker/wiki/Package-versions
 
 ### Step-by-step Instructions (for Staging server)
 
