@@ -9,7 +9,7 @@ docker run -it -p 3838:3838 -v /your/local/shiny-app/folder/:/srv/shiny-server/a
 Then open browser to http://localhost:3838/
 
 ## Configs
-`/your/local/shiny-app/folder/` = a folder with R apps in it
+`/your/local/shiny-app/folder/` = a folder with R apps in it on your localhost machine
 
 Default, working `shiny-server.conf`: 
 ```
